@@ -97,9 +97,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 7500,
    "reason": "本命84%、鉄板級、買い目全体の期待値の平均1.5と妙味あり、本命のモーター2連対41%と素性も良い。"
   },
   {
@@ -429,7 +429,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "4レースを精算し、的中0本。現在の残高は7,500円。",
+ "comment": "5レースを精算し、的中0本。現在の残高は7,500円。",
  "notes": [],
- "updated": "2026-11-29T10:34:20+09:00"
+ "updated": "2026-11-29T10:54:19+09:00"
 }
