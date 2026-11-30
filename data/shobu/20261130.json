@@ -309,12 +309,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命78%、鉄板級。買うつもりで予定。"
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
   },
   {
    "venue": 1,
@@ -429,5 +429,5 @@
  "pl": null,
  "comment": "12レースを精算し、的中1本。最大の的中は浜名湖12Rの払戻2,490円。現在の残高は5,290円。",
  "notes": [],
- "updated": "2026-11-30T17:24:21+09:00"
+ "updated": "2026-11-30T17:44:15+09:00"
 }
