@@ -275,9 +275,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 5890,
    "reason": "本命82%、鉄板級、買い目全体の期待値の平均1.1。"
   },
   {
@@ -293,9 +293,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 5290,
    "reason": "本命85%、鉄板級、買い目全体の期待値の平均1.2、本命のモーター2連対42%と素性も良い。"
   },
   {
@@ -427,7 +427,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "12レースを精算し、的中1本。最大の的中は浜名湖12Rの払戻2,490円。現在の残高は5,290円。",
+ "comment": "14レースを精算し、的中1本。最大の的中は浜名湖12Rの払戻2,490円。現在の残高は5,290円。",
  "notes": [],
- "updated": "2026-11-30T17:54:15+09:00"
+ "updated": "2026-11-30T18:04:20+09:00"
 }
