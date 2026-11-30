@@ -75,9 +75,9 @@
    "unit": 100,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 8400,
    "reason": "本命27%と割れたレースだが、買い目全体の期待値の平均3.9と妙味あり、本命のモーター2連対46%と素性も良い、朝の予定外だが妙味で追加。"
   },
   {
@@ -429,7 +429,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "2レースを精算し、的中0本。現在の残高は7,800円。",
+ "comment": "3レースを精算し、的中0本。現在の残高は7,800円。",
  "notes": [],
- "updated": "2026-11-30T11:14:15+09:00"
+ "updated": "2026-11-30T11:24:22+09:00"
 }
