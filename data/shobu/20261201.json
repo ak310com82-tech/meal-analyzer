@@ -200,12 +200,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命87%、鉄板級。買うつもりで予定。"
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
   },
   {
    "venue": 3,
@@ -428,5 +428,5 @@
  "pl": null,
  "comment": "7レースを精算し、的中2本。最大の的中はびわこ2Rの払戻4,670円。現在の残高は14,440円。",
  "notes": [],
- "updated": "2026-12-01T13:14:33+09:00"
+ "updated": "2026-12-01T13:44:17+09:00"
 }
