@@ -308,9 +308,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 8920,
    "reason": "本命82%、鉄板級、買い目全体の期待値の平均1.7と妙味あり。"
   },
   {
@@ -326,9 +326,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 8320,
    "reason": "本命75%、鉄板級、買い目全体の期待値の平均1.2、本命のモーター2連対40%と素性も良い。"
   },
   {
@@ -424,9 +424,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "13レースを精算し、的中4本。最大の的中は多摩川10Rの払戻2,040円。現在の残高は8,320円。",
+ "comment": "15レースを精算し、的中4本。最大の的中は多摩川10Rの払戻2,040円。現在の残高は8,320円。",
  "notes": [
   "19:04時点で残高8,320円とスタートの10,000円を割り込んだため、ここからは一番堅いレースに寄せる勝負に出る。"
  ],
- "updated": "2026-12-02T19:04:15+09:00"
+ "updated": "2026-12-02T19:24:16+09:00"
 }
