@@ -3,6 +3,18 @@
  "cancelled": [
   {
    "stad": 11,
+   "race": 1
+  },
+  {
+   "stad": 11,
+   "race": 2
+  },
+  {
+   "stad": 11,
+   "race": 3
+  },
+  {
+   "stad": 11,
    "race": 4
   },
   {
