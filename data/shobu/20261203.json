@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-03",
+ "start": 10000,
+ "bets": [
+  {
+   "venue": 23,
+   "venueName": "唐津",
+   "race": 1,
+   "deadline": "2026-12-03T08:35:00+09:00",
+   "picks": [
+    "1-3-4",
+    "1-3-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命74%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 23,
+   "venueName": "唐津",
+   "race": 3,
+   "deadline": "2026-12-03T09:27:00+09:00",
+   "picks": [
+    "1-3-4",
+    "1-3-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命73%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 17,
+   "venueName": "宮島",
+   "race": 1,
+   "deadline": "2026-12-03T10:16:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命77%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 23,
+   "venueName": "唐津",
+   "race": 7,
+   "deadline": "2026-12-03T11:22:00+09:00",
+   "picks": [
+    "1-5-2",
+    "1-2-5"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命82%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 23,
+   "venueName": "唐津",
+   "race": 10,
+   "deadline": "2026-12-03T12:52:00+09:00",
+   "picks": [
+    "1-3-4",
+    "1-4-3"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 6,
+   "venueName": "浜名湖",
+   "race": 7,
+   "deadline": "2026-12-03T13:13:00+09:00",
+   "picks": [
+    "1-4-3",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命75%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 21,
+   "venueName": "芦屋",
+   "race": 11,
+   "deadline": "2026-12-03T13:52:00+09:00",
+   "picks": [
+    "1-3-4",
+    "1-3-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命81%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 23,
+   "venueName": "唐津",
+   "race": 12,
+   "deadline": "2026-12-03T14:07:00+09:00",
+   "picks": [
+    "1-4-2",
+    "1-2-4"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命73%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 11,
+   "venueName": "びわこ",
+   "race": 11,
+   "deadline": "2026-12-03T15:29:00+09:00",
+   "picks": [
+    "1-2-3",
+    "1-3-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命75%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 18,
+   "venueName": "徳山",
+   "race": 11,
+   "deadline": "2026-12-03T15:45:00+09:00",
+   "picks": [
+    "1-4-3",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 5,
+   "venueName": "多摩川",
+   "race": 12,
+   "deadline": "2026-12-03T15:50:00+09:00",
+   "picks": [
+    "1-4-2",
+    "1-2-4"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命72%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 18,
+   "venueName": "徳山",
+   "race": 12,
+   "deadline": "2026-12-03T16:21:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 12,
+   "venueName": "住之江",
+   "race": 4,
+   "deadline": "2026-12-03T16:43:00+09:00",
+   "picks": [
+    "1-4-5",
+    "1-5-4"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命75%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 24,
+   "venueName": "大村",
+   "race": 7,
+   "deadline": "2026-12-03T18:17:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-3-5"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命74%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 20,
+   "venueName": "若松",
+   "race": 9,
+   "deadline": "2026-12-03T18:55:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命74%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 24,
+   "venueName": "大村",
+   "race": 9,
+   "deadline": "2026-12-03T19:16:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命79%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 20,
+   "venueName": "若松",
+   "race": 10,
+   "deadline": "2026-12-03T19:23:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命78%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 20,
+   "venueName": "若松",
+   "race": 11,
+   "deadline": "2026-12-03T20:03:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命74%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 20,
+   "venueName": "若松",
+   "race": 12,
+   "deadline": "2026-12-03T20:31:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命75%、鉄板級。買うつもりで予定。"
+  },
+  {
+   "venue": 19,
+   "venueName": "下関",
+   "race": 8,
+   "deadline": "2026-12-03T20:59:00+09:00",
+   "picks": [
+    "1-2-3",
+    "1-3-2"
+   ],
+   "points": 2,
+   "unit": 300,
+   "stake": 600,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+  }
+ ],
+ "finalBalance": null,
+ "pl": null,
+ "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "notes": [],
+ "updated": "2026-12-03T07:34:15+09:00"
+}
