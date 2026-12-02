@@ -33,9 +33,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 10360,
    "reason": "本命73%、鉄板級、買い目全体の期待値の平均4.2と妙味あり、本命のモーター2連対41%と素性も良い。"
   },
   {
@@ -365,7 +365,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "1レースを精算し、的中1本。最大の的中は鳴門1Rの払戻1,560円。現在の残高は10,360円。",
+ "comment": "2レースを精算し、的中1本。最大の的中は鳴門1Rの払戻1,560円。現在の残高は10,360円。",
  "notes": [],
- "updated": "2026-12-02T09:34:15+09:00"
+ "updated": "2026-12-02T10:14:20+09:00"
 }
