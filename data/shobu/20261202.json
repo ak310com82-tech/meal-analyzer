@@ -51,9 +51,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 9760,
    "reason": "本命81%、鉄板級、買い目全体の期待値の平均1.7と妙味あり。"
   },
   {
@@ -69,10 +69,10 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命79%、鉄板級。買うつもりで予定。"
+   "reason": "本命79%、鉄板級、買い目全体の期待値の平均1.4と妙味あり。"
   },
   {
    "venue": 13,
@@ -365,7 +365,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "2レースを精算し、的中1本。最大の的中は鳴門1Rの払戻1,560円。現在の残高は9,760円。",
+ "comment": "3レースを精算し、的中1本。最大の的中は鳴門1Rの払戻1,560円。現在の残高は9,160円。",
  "notes": [],
- "updated": "2026-12-02T10:24:16+09:00"
+ "updated": "2026-12-02T11:04:32+09:00"
 }
