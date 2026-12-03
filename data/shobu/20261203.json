@@ -257,9 +257,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 7450,
    "reason": "本命69%、鉄板級、買い目全体の期待値の平均1.4と妙味あり。"
   },
   {
@@ -268,17 +268,16 @@
    "race": 12,
    "deadline": "2026-12-03T16:21:00+09:00",
    "picks": [
-    "1-2-4",
     "1-4-2"
    ],
-   "points": 2,
+   "points": 1,
    "unit": 300,
-   "stake": 600,
+   "stake": 300,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+   "reason": "本命84%、鉄板級、買い目全体の期待値の平均1.3、展示の足色も本命が上位、本命のモーター2連対44%と素性も良い。"
   },
   {
    "venue": 12,
@@ -427,7 +426,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "9レースを精算し、的中2本。最大の的中はびわこ11Rの払戻1,620円。現在の残高は7,450円。",
+ "comment": "10レースを精算し、的中2本。最大の的中はびわこ11Rの払戻1,620円。現在の残高は7,150円。",
  "notes": [],
- "updated": "2026-12-03T16:04:23+09:00"
+ "updated": "2026-12-03T16:14:14+09:00"
 }
