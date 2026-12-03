@@ -65,12 +65,34 @@
    ],
    "points": 2,
    "unit": 300,
+   "stake": 0,
+   "mode": "通常",
+   "status": "passed",
+   "payout": 0,
+   "balanceAfter": null,
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
+  },
+  {
+   "venue": 5,
+   "venueName": "多摩川",
+   "race": 3,
+   "deadline": "2026-12-03T11:26:00+09:00",
+   "picks": [
+    "1-2-3",
+    "1-3-2",
+    "2-1-3",
+    "3-1-2",
+    "1-2-4",
+    "2-3-1"
+   ],
+   "points": 6,
+   "unit": 100,
    "stake": 600,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命82%、鉄板級。買うつもりで予定。"
+   "reason": "本命42%と割れたレースだが、買い目全体の期待値の平均2.6と妙味あり、朝の予定外だが妙味で追加。"
   },
   {
    "venue": 23,
@@ -363,7 +385,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "2レースを精算し、的中0本。現在の残高は9,400円。",
+ "comment": "2レースを精算し、的中0本。現在の残高は8,800円。",
  "notes": [],
- "updated": "2026-12-03T10:44:14+09:00"
+ "updated": "2026-12-03T11:14:23+09:00"
 }
