@@ -30,12 +30,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命73%、鉄板級。買うつもりで予定。"
+   "reason": "締切前にオッズが届かず、期待値の判定ができなかったため見送り。"
   },
   {
    "venue": 17,
@@ -366,5 +366,5 @@
  "pl": null,
  "comment": "1レースを精算し、的中0本。現在の残高は9,700円。",
  "notes": [],
- "updated": "2026-12-03T09:04:17+09:00"
+ "updated": "2026-12-03T09:14:15+09:00"
 }
