@@ -239,9 +239,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 8050,
    "reason": "本命77%、鉄板級、買い目全体の期待値の平均1.3。"
   },
   {
@@ -426,7 +426,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "10レースを精算し、的中2本。最大の的中はびわこ11Rの払戻1,620円。現在の残高は7,150円。",
+ "comment": "11レースを精算し、的中2本。最大の的中はびわこ11Rの払戻1,620円。現在の残高は7,150円。",
  "notes": [],
- "updated": "2026-12-03T16:14:14+09:00"
+ "updated": "2026-12-03T16:24:16+09:00"
 }
