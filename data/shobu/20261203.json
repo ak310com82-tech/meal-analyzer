@@ -150,9 +150,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 8530,
    "reason": "本命76%、鉄板級、買い目全体の期待値の平均1.2、本命のモーター2連対42%と素性も良い。"
   },
   {
@@ -427,7 +427,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "5レースを精算し、的中1本。最大の的中はびわこ3Rの払戻1,430円。現在の残高は8,230円。",
+ "comment": "6レースを精算し、的中1本。最大の的中はびわこ3Rの払戻1,430円。現在の残高は8,230円。",
  "notes": [],
- "updated": "2026-12-03T13:04:17+09:00"
+ "updated": "2026-12-03T13:24:16+09:00"
 }
