@@ -342,10 +342,10 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命79%、鉄板級。買うつもりで予定。"
+   "reason": "本命79%、鉄板級、買い目全体の期待値の平均3.5と妙味あり。"
   },
   {
    "venue": 12,
@@ -422,7 +422,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "13レースを精算し、的中0本。現在の残高は3,500円。",
+ "comment": "13レースを精算し、的中0本。現在の残高は2,900円。",
  "notes": [],
- "updated": "2026-12-04T17:14:14+09:00"
+ "updated": "2026-12-04T17:44:19+09:00"
 }
