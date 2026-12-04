@@ -44,17 +44,16 @@
    "race": 1,
    "deadline": "2026-12-04T10:16:00+09:00",
    "picks": [
-    "1-5-2",
     "1-2-5"
    ],
-   "points": 2,
+   "points": 1,
    "unit": 300,
-   "stake": 600,
+   "stake": 300,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命73%、鉄板級。買うつもりで予定。"
+   "reason": "本命73%、鉄板級、買い目全体の期待値の平均1.0。"
   },
   {
    "venue": 21,
@@ -367,5 +366,5 @@
  "pl": null,
  "comment": "",
  "notes": [],
- "updated": "2026-12-04T09:04:17+09:00"
+ "updated": "2026-12-04T10:04:17+09:00"
 }
