@@ -255,9 +255,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 10520,
    "reason": "本命86%、鉄板級、買い目全体の期待値の平均1.4と妙味あり、展示の足色も本命が上位。"
   },
   {
@@ -425,7 +425,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "10レースを精算し、的中2本。最大の的中は福岡10Rの払戻3,720円。現在の残高は10,520円。",
+ "comment": "11レースを精算し、的中2本。最大の的中は福岡10Rの払戻3,720円。現在の残高は10,520円。",
  "notes": [],
- "updated": "2026-12-05T16:14:20+09:00"
+ "updated": "2026-12-05T16:54:27+09:00"
 }
