@@ -327,9 +327,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 9320,
    "reason": "本命75%、鉄板級、買い目全体の期待値の平均1.3と妙味あり。"
   },
   {
@@ -343,12 +343,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命82%、鉄板級。買うつもりで予定。"
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
   },
   {
    "venue": 19,
@@ -425,9 +425,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "12レースを精算し、的中2本。最大の的中は福岡10Rの払戻3,720円。現在の残高は9,320円。",
+ "comment": "13レースを精算し、的中2本。最大の的中は福岡10Rの払戻3,720円。現在の残高は9,320円。",
  "notes": [
   "19:04時点で残高9,320円とスタートの10,000円を割り込んだため、ここからは一番堅いレースに寄せる勝負に出る。"
  ],
- "updated": "2026-12-05T19:04:14+09:00"
+ "updated": "2026-12-05T19:14:14+09:00"
 }
