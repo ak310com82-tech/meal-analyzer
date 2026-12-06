@@ -139,12 +139,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命80%、鉄板級。買うつもりで予定。"
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
   },
   {
    "venue": 8,
@@ -403,5 +403,5 @@
  "pl": null,
  "comment": "2レースを精算し、的中1本。最大の的中は常滑1Rの払戻1,380円。現在の残高は10,380円。",
  "notes": [],
- "updated": "2026-12-06T10:34:14+09:00"
+ "updated": "2026-12-06T10:44:17+09:00"
 }
