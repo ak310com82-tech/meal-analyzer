@@ -359,9 +359,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "void",
+   "payout": 600,
+   "balanceAfter": 12280,
    "reason": "本命75%、鉄板級、買い目全体の期待値の平均1.4と妙味あり。"
   },
   {
@@ -396,7 +396,7 @@
    "mode": "通常",
    "status": "miss",
    "payout": 0,
-   "balanceAfter": 11380,
+   "balanceAfter": 11980,
    "reason": "本命87%、鉄板級、買い目全体の期待値の平均1.3と妙味あり。"
   },
   {
@@ -413,13 +413,15 @@
    "mode": "通常",
    "status": "miss",
    "payout": 0,
-   "balanceAfter": 11080,
+   "balanceAfter": 11680,
    "reason": "本命72%、鉄板級、買い目全体の期待値の平均1.5と妙味あり、展示の足色も本命が上位。"
   }
  ],
- "finalBalance": null,
- "pl": null,
- "comment": "13レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。現在の残高は11,080円。",
- "notes": [],
- "updated": "2026-12-06T20:54:17+09:00"
+ "finalBalance": 11680,
+ "pl": 1680,
+ "comment": "13レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。結果データが届かず返還扱いが1レース。最終残高11,680円（+1,680円）。",
+ "notes": [
+  "福岡12Rは結果データが届かず精算できないため、返還扱いとした。"
+ ],
+ "updated": "2026-12-07T07:19:16+09:00"
 }
