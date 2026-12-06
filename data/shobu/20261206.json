@@ -32,9 +32,9 @@
    "unit": 100,
    "stake": 100,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 9900,
    "reason": "本命79%、鉄板級、買い目全体の期待値の平均1.2、風6mで金額は半分に。"
   },
   {
@@ -48,12 +48,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命86%、鉄板級。買うつもりで予定。"
+   "reason": "締切に間に合わず見送り。"
   },
   {
    "venue": 14,
@@ -66,12 +66,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+   "reason": "締切前にオッズが届かず、期待値の判定ができなかったため見送り。"
   },
   {
    "venue": 8,
@@ -364,7 +364,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "",
+ "comment": "1レースを精算し、的中0本。現在の残高は9,900円。",
  "notes": [],
- "updated": "2026-12-06T08:44:16+09:00"
+ "updated": "2026-12-06T09:14:16+09:00"
 }
