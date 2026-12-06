@@ -251,12 +251,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命75%、鉄板級。買うつもりで予定。"
+   "reason": "締切前にオッズが届かず、期待値の判定ができなかったため見送り。"
   },
   {
    "venue": 22,
@@ -425,5 +425,5 @@
  "pl": null,
  "comment": "5レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。現在の残高は14,680円。",
  "notes": [],
- "updated": "2026-12-06T13:24:14+09:00"
+ "updated": "2026-12-06T13:44:15+09:00"
 }
