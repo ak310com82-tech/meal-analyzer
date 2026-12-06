@@ -324,9 +324,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 12580,
    "reason": "本命72%、鉄板級、買い目全体の期待値の平均2.3と妙味あり。"
   },
   {
@@ -421,7 +421,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "9レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。現在の残高は12,280円。",
+ "comment": "10レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。現在の残高は12,280円。",
  "notes": [],
- "updated": "2026-12-06T15:54:23+09:00"
+ "updated": "2026-12-06T16:14:14+09:00"
 }
