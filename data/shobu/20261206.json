@@ -317,17 +317,17 @@
    "race": 12,
    "deadline": "2026-12-06T16:00:00+09:00",
    "picks": [
-    "1-2-3",
-    "1-2-4"
+    "1-2-4",
+    "1-2-3"
    ],
    "points": 2,
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命72%、鉄板級。買うつもりで予定。"
+   "reason": "本命72%、鉄板級、買い目全体の期待値の平均2.3と妙味あり。"
   },
   {
    "venue": 8,
@@ -335,17 +335,16 @@
    "race": 12,
    "deadline": "2026-12-06T16:03:00+09:00",
    "picks": [
-    "1-5-3",
     "1-5-2"
    ],
-   "points": 2,
+   "points": 1,
    "unit": 300,
-   "stake": 600,
+   "stake": 300,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命80%、鉄板級。買うつもりで予定。"
+   "reason": "本命76%、鉄板級、買い目全体の期待値の平均1.0。"
   },
   {
    "venue": 22,
@@ -422,7 +421,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "9レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。現在の残高は13,180円。",
+ "comment": "9レースを精算し、的中3本。最大の的中は宮島2Rの払戻4,030円。現在の残高は12,280円。",
  "notes": [],
- "updated": "2026-12-06T15:44:14+09:00"
+ "updated": "2026-12-06T15:54:23+09:00"
 }
