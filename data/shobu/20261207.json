@@ -344,9 +344,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 5120,
    "reason": "本命73%、鉄板級、買い目全体の期待値の平均2.4と妙味あり。"
   },
   {
@@ -424,7 +424,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "16レースを精算し、的中2本。最大の的中は常滑9Rの払戻1,740円。現在の残高は5,120円。",
+ "comment": "17レースを精算し、的中2本。最大の的中は常滑9Rの払戻1,740円。現在の残高は5,120円。",
  "notes": [],
- "updated": "2026-12-07T16:14:15+09:00"
+ "updated": "2026-12-07T16:44:14+09:00"
 }
