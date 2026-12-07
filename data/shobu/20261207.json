@@ -256,9 +256,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 1740,
+   "balanceAfter": 5840,
    "reason": "本命86%、鉄板級、買い目全体の期待値の平均1.1、展示の足色も本命が上位、本命のモーター2連対51%と素性も良い。"
   },
   {
@@ -273,9 +273,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 1680,
+   "balanceAfter": 7220,
    "reason": "本命89%、鉄板級、買い目全体の期待値の平均1.2、展示の足色も本命が上位。"
   },
   {
@@ -284,17 +284,16 @@
    "race": 10,
    "deadline": "2026-12-07T14:50:00+09:00",
    "picks": [
-    "1-2-3",
     "1-3-2"
    ],
-   "points": 2,
+   "points": 1,
    "unit": 300,
-   "stake": 600,
+   "stake": 300,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命80%、鉄板級。買うつもりで予定。"
+   "reason": "本命84%、鉄板級、買い目全体の期待値の平均1.4と妙味あり、展示の足色も本命が上位、本命のモーター2連対54%と素性も良い。"
   },
   {
    "venue": 11,
@@ -425,7 +424,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "11レースを精算し、的中0本。現在の残高は3,800円。",
+ "comment": "13レースを精算し、的中2本。最大の的中は常滑9Rの払戻1,740円。現在の残高は6,920円。",
  "notes": [],
- "updated": "2026-12-07T14:34:14+09:00"
+ "updated": "2026-12-07T14:44:17+09:00"
 }
