@@ -3,6 +3,27 @@
  "start": 10000,
  "bets": [
   {
+   "venue": 10,
+   "venueName": "三国",
+   "race": 2,
+   "deadline": "2026-12-08T09:13:00+09:00",
+   "picks": [
+    "1-2-6",
+    "2-6-1",
+    "1-6-2",
+    "6-2-1",
+    "6-1-2"
+   ],
+   "points": 5,
+   "unit": 100,
+   "stake": 500,
+   "mode": "通常",
+   "status": "pending",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "本命31%と割れたレースだが、買い目全体の期待値の平均4.3と妙味あり、本命のモーター2連対44%と素性も良い、朝の予定外だが妙味で追加。"
+  },
+  {
    "venue": 18,
    "venueName": "徳山",
    "race": 1,
@@ -365,7 +386,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "comment": "",
  "notes": [],
- "updated": "2026-12-08T07:34:14+09:00"
+ "updated": "2026-12-08T09:04:21+09:00"
 }
