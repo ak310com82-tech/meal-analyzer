@@ -131,9 +131,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 6800,
    "reason": "本命74%、鉄板級、買い目全体の期待値の平均2.0と妙味あり。"
   },
   {
@@ -148,9 +148,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 1200,
+   "balanceAfter": 7700,
    "reason": "本命87%、鉄板級、買い目全体の期待値の平均1.0、展示の足色も本命が上位。"
   },
   {
@@ -426,7 +426,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "6レースを精算し、的中0本。現在の残高は6,500円。",
+ "comment": "8レースを精算し、的中1本。最大の的中は尼崎6Rの払戻1,200円。現在の残高は7,700円。",
  "notes": [],
- "updated": "2026-12-08T12:44:15+09:00"
+ "updated": "2026-12-08T13:14:13+09:00"
 }
