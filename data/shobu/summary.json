@@ -95,9 +95,17 @@
    "stakeTotal": 13300,
    "payoutTotal": 3420,
    "betCount": 21
+  },
+  {
+   "date": "2026-12-08",
+   "pl": -10000,
+   "finalBalance": 0,
+   "stakeTotal": 11200,
+   "payoutTotal": 1200,
+   "betCount": 18
   }
  ],
- "totalPl": -42620,
- "dayCount": 12,
+ "totalPl": -52620,
+ "dayCount": 13,
  "plusDays": 5
 }
