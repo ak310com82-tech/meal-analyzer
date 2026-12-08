@@ -287,12 +287,12 @@
    ],
    "points": 2,
    "unit": 300,
-   "stake": 600,
+   "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命80%、鉄板級。買うつもりで予定。"
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
   },
   {
    "venue": 7,
@@ -425,5 +425,5 @@
  "pl": null,
  "comment": "14レースを精算し、的中1本。最大の的中は尼崎6Rの払戻1,200円。現在の残高は5,000円。",
  "notes": [],
- "updated": "2026-12-08T16:24:21+09:00"
+ "updated": "2026-12-08T16:54:18+09:00"
 }
