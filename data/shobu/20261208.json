@@ -113,9 +113,9 @@
    "unit": 100,
    "stake": 200,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 7400,
    "reason": "本命80%、鉄板級、買い目全体の期待値の平均3.3と妙味あり、風6mで金額は半分に。"
   },
   {
@@ -142,17 +142,16 @@
    "race": 6,
    "deadline": "2026-12-08T12:56:00+09:00",
    "picks": [
-    "1-4-2",
-    "1-4-3"
+    "1-2-4"
    ],
-   "points": 2,
+   "points": 1,
    "unit": 300,
-   "stake": 600,
+   "stake": 300,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命80%、鉄板級。買うつもりで予定。"
+   "reason": "本命87%、鉄板級、買い目全体の期待値の平均1.0、展示の足色も本命が上位。"
   },
   {
    "venue": 5,
@@ -427,7 +426,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "5レースを精算し、的中0本。現在の残高は6,800円。",
+ "comment": "6レースを精算し、的中0本。現在の残高は6,500円。",
  "notes": [],
- "updated": "2026-12-08T12:34:15+09:00"
+ "updated": "2026-12-08T12:44:15+09:00"
 }
