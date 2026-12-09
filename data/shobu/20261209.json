@@ -199,9 +199,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 7450,
    "reason": "本命82%、鉄板級、買い目全体の期待値の平均2.1と妙味あり。"
   },
   {
@@ -228,17 +228,16 @@
    "race": 12,
    "deadline": "2026-12-09T14:27:00+09:00",
    "picks": [
-    "1-2-4",
-    "1-4-2"
+    "1-4-3"
    ],
-   "points": 2,
-   "unit": 300,
-   "stake": 600,
+   "points": 1,
+   "unit": 100,
+   "stake": 100,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命81%、鉄板級。買うつもりで予定。"
+   "reason": "本命87%、鉄板級、買い目全体の期待値の平均2.4と妙味あり、展示の足色も本命が上位、本命のモーター2連対44%と素性も良い、風7mで金額は半分に。"
   },
   {
    "venue": 13,
@@ -423,9 +422,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "7レースを精算し、的中1本。最大の的中は多摩川2Rの払戻650円。現在の残高は6,850円。",
+ "comment": "8レースを精算し、的中1本。最大の的中は多摩川2Rの払戻650円。現在の残高は6,750円。",
  "notes": [
   "三国は風8mと強風のため、本日はこの場を見送る。"
  ],
- "updated": "2026-12-09T14:04:15+09:00"
+ "updated": "2026-12-09T14:14:16+09:00"
 }
