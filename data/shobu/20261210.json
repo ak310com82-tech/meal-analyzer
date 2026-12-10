@@ -159,17 +159,16 @@
    "race": 6,
    "deadline": "2026-12-10T12:47:00+09:00",
    "picks": [
-    "1-2-3",
-    "1-2-4"
+    "1-2-3"
    ],
-   "points": 2,
+   "points": 1,
    "unit": 300,
-   "stake": 600,
+   "stake": 300,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命76%、鉄板級。買うつもりで予定。"
+   "reason": "本命76%、鉄板級、買い目全体の期待値の平均1.6と妙味あり。"
   },
   {
    "venue": 21,
@@ -426,7 +425,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "5レースを精算し、的中0本。現在の残高は6,500円。",
+ "comment": "5レースを精算し、的中0本。現在の残高は6,200円。",
  "notes": [],
- "updated": "2026-12-10T12:24:16+09:00"
+ "updated": "2026-12-10T12:34:17+09:00"
 }
