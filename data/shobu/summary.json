@@ -139,5 +139,19 @@
  "totalPl": -65230,
  "dayCount": 15,
  "plusDays": 5,
- "seasons": []
+ "seasons": [
+  {
+   "no": 1,
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-11",
+   "target": 150000,
+   "deadlineDays": 30,
+   "deadlineDate": "2027-01-09",
+   "result": null,
+   "finalBalance": 10000,
+   "days": 1,
+   "stakeTotal": 0,
+   "payoutTotal": 0
+  }
+ ]
 }
