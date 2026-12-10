@@ -15,10 +15,10 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命85%、鉄板級。買うつもりで予定。"
+   "reason": "本命85%、鉄板級、買い目全体の期待値の平均2.1と妙味あり。"
   },
   {
    "venue": 21,
@@ -365,7 +365,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "comment": "",
  "notes": [],
- "updated": "2026-12-10T07:34:52+09:00"
+ "updated": "2026-12-10T09:14:20+09:00"
 }
