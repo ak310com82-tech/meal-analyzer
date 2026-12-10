@@ -270,9 +270,9 @@
    "unit": 300,
    "stake": 600,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 2340,
+   "balanceAfter": 9980,
    "reason": "本命78%、鉄板級、買い目全体の期待値の平均1.4と妙味あり。"
   },
   {
@@ -287,9 +287,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 9680,
    "reason": "本命75%、鉄板級、買い目全体の期待値の平均1.4と妙味あり。"
   },
   {
@@ -420,7 +420,7 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "12レースを精算し、的中2本。最大の的中は宮島5Rの払戻2,010円。現在の残高は7,040円。",
+ "comment": "14レースを精算し、的中3本。最大の的中は児島9Rの払戻2,340円。現在の残高は9,380円。",
  "notes": [],
- "updated": "2026-12-10T14:54:21+09:00"
+ "updated": "2026-12-10T15:14:15+09:00"
 }
