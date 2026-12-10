@@ -6,7 +6,8 @@
    "finalBalance": 10100,
    "stakeTotal": 20550,
    "payoutTotal": 20650,
-   "betCount": 20
+   "betCount": 20,
+   "season": null
   },
   {
    "date": "2026-11-27",
@@ -14,7 +15,8 @@
    "finalBalance": 11580,
    "stakeTotal": 7900,
    "payoutTotal": 9480,
-   "betCount": 17
+   "betCount": 17,
+   "season": null
   },
   {
    "date": "2026-11-28",
@@ -22,7 +24,8 @@
    "finalBalance": 6790,
    "stakeTotal": 5100,
    "payoutTotal": 1890,
-   "betCount": 12
+   "betCount": 12,
+   "season": null
   },
   {
    "date": "2026-11-29",
@@ -30,7 +33,8 @@
    "finalBalance": 2530,
    "stakeTotal": 9700,
    "payoutTotal": 2230,
-   "betCount": 17
+   "betCount": 17,
+   "season": null
   },
   {
    "date": "2026-11-30",
@@ -38,7 +42,8 @@
    "finalBalance": 12020,
    "stakeTotal": 14600,
    "payoutTotal": 16620,
-   "betCount": 20
+   "betCount": 20,
+   "season": null
   },
   {
    "date": "2026-12-01",
@@ -46,7 +51,8 @@
    "finalBalance": 11480,
    "stakeTotal": 7400,
    "payoutTotal": 8880,
-   "betCount": 18
+   "betCount": 18,
+   "season": null
   },
   {
    "date": "2026-12-02",
@@ -54,7 +60,8 @@
    "finalBalance": 620,
    "stakeTotal": 16400,
    "payoutTotal": 7020,
-   "betCount": 21
+   "betCount": 21,
+   "season": null
   },
   {
    "date": "2026-12-03",
@@ -62,7 +69,8 @@
    "finalBalance": 50,
    "stakeTotal": 13000,
    "payoutTotal": 3050,
-   "betCount": 18
+   "betCount": 18,
+   "season": null
   },
   {
    "date": "2026-12-04",
@@ -70,7 +78,8 @@
    "finalBalance": 1100,
    "stakeTotal": 8900,
    "payoutTotal": 0,
-   "betCount": 18
+   "betCount": 18,
+   "season": null
   },
   {
    "date": "2026-12-05",
@@ -78,7 +87,8 @@
    "finalBalance": 9310,
    "stakeTotal": 7800,
    "payoutTotal": 7110,
-   "betCount": 17
+   "betCount": 17,
+   "season": null
   },
   {
    "date": "2026-12-06",
@@ -86,7 +96,8 @@
    "finalBalance": 11680,
    "stakeTotal": 5800,
    "payoutTotal": 7480,
-   "betCount": 14
+   "betCount": 14,
+   "season": null
   },
   {
    "date": "2026-12-07",
@@ -94,7 +105,8 @@
    "finalBalance": 120,
    "stakeTotal": 13300,
    "payoutTotal": 3420,
-   "betCount": 21
+   "betCount": 21,
+   "season": null
   },
   {
    "date": "2026-12-08",
@@ -102,7 +114,8 @@
    "finalBalance": 0,
    "stakeTotal": 11200,
    "payoutTotal": 1200,
-   "betCount": 18
+   "betCount": 18,
+   "season": null
   },
   {
    "date": "2026-12-09",
@@ -110,10 +123,21 @@
    "finalBalance": 7310,
    "stakeTotal": 7900,
    "payoutTotal": 5210,
-   "betCount": 18
+   "betCount": 18,
+   "season": null
+  },
+  {
+   "date": "2026-12-10",
+   "pl": -9920,
+   "finalBalance": 80,
+   "stakeTotal": 15800,
+   "payoutTotal": 5880,
+   "betCount": 21,
+   "season": null
   }
  ],
- "totalPl": -55310,
- "dayCount": 14,
- "plusDays": 5
+ "totalPl": -65230,
+ "dayCount": 15,
+ "plusDays": 5,
+ "seasons": []
 }
