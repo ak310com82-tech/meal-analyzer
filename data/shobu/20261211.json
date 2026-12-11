@@ -15,10 +15,10 @@
    "unit": 0,
    "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命85%、鉄板級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+   "reason": "締切前のオッズで買い目の期待値が1.1を割り、買える目がなくなったため見送り。"
   },
   {
    "venue": 13,
@@ -26,17 +26,16 @@
    "race": 5,
    "deadline": "2026-12-11T12:24:00+09:00",
    "picks": [
-    "1-4-3",
     "1-4-2"
    ],
-   "points": 2,
-   "unit": 0,
-   "stake": 0,
+   "points": 1,
+   "unit": 3000,
+   "stake": 3000,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命86%、鉄板級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+   "reason": "本命89%、鉄板級、目標150,000円まであと140,000円、買い目の合成オッズ10.3倍、不足分から逆算して1点3,000円、展示の足色も本命が上位。"
   },
   {
    "venue": 23,
@@ -59,9 +58,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "comment": "第1期、目標150,000円まであと140,000円（期限まであと30日）。",
  "notes": [],
- "updated": "2026-12-11T07:34:17+09:00",
+ "updated": "2026-12-11T12:14:31+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -70,7 +69,7 @@
   "endDate": "2027-01-09",
   "daysLeft": 30,
   "openingBalance": 10000,
-  "balance": 10000,
+  "balance": 7000,
   "settledBalance": 10000,
   "remaining": 140000,
   "closed": null
