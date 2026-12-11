@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-12",
+ "start": 7000,
+ "bets": [
+  {
+   "venue": 18,
+   "venueName": "徳山",
+   "race": 3,
+   "deadline": "2026-12-12T09:35:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命82%、鉄板級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  },
+  {
+   "venue": 12,
+   "venueName": "住之江",
+   "race": 5,
+   "deadline": "2026-12-12T17:19:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命85%、鉄板級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  },
+  {
+   "venue": 19,
+   "venueName": "下関",
+   "race": 11,
+   "deadline": "2026-12-12T20:07:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命84%、鉄板級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  }
+ ],
+ "finalBalance": null,
+ "pl": null,
+ "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "notes": [],
+ "updated": "2026-12-12T07:34:16+09:00",
+ "season": {
+  "no": 1,
+  "startDate": "2026-12-11",
+  "target": 150000,
+  "deadlineDays": 30,
+  "endDate": "2027-01-09",
+  "daysLeft": 29,
+  "openingBalance": 7000,
+  "balance": 7000,
+  "settledBalance": 7000,
+  "remaining": 143000,
+  "closed": null
+ }
+}
