@@ -51,17 +51,17 @@
    "unit": 200,
    "stake": 400,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 1100,
    "reason": "本命91%、鉄板級、目標150,000円まであと148,500円、買い目の合成オッズ9.5倍、不足分から逆算して1点200円、展示の足色も本命が上位。"
   }
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "第1期、目標150,000円まであと148,500円（期限まであと26日）。",
+ "comment": "1レースを精算し、的中0本。現在の残高は1,100円。第1期、目標150,000円まであと148,900円（期限まであと26日）。",
  "notes": [],
- "updated": "2026-12-15T15:54:30+09:00",
+ "updated": "2026-12-15T16:14:32+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -71,8 +71,8 @@
   "daysLeft": 26,
   "openingBalance": 1500,
   "balance": 1100,
-  "settledBalance": 1500,
-  "remaining": 148500,
+  "settledBalance": 1100,
+  "remaining": 148900,
   "closed": null
  }
 }
