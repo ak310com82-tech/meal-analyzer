@@ -32,9 +32,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 1230,
+   "balanceAfter": 2030,
    "reason": "本命90%、鉄板級、目標150,000円まであと148,900円、買い目の合成オッズ8.1倍、不足分から逆算して1点300円。"
   },
   {
@@ -58,9 +58,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "第1期、目標150,000円まであと148,900円（期限まであと25日）。",
+ "comment": "1レースを精算し、的中1本。最大の的中は福岡7Rの払戻1,230円。現在の残高は2,030円。第1期、目標150,000円まであと147,970円（期限まであと25日）。",
  "notes": [],
- "updated": "2026-12-16T13:34:30+09:00",
+ "updated": "2026-12-16T14:04:20+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -69,9 +69,9 @@
   "endDate": "2027-01-09",
   "daysLeft": 25,
   "openingBalance": 1100,
-  "balance": 800,
-  "settledBalance": 1100,
-  "remaining": 148900,
+  "balance": 2030,
+  "settledBalance": 2030,
+  "remaining": 147970,
   "closed": null
  }
 }
