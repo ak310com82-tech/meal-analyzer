@@ -188,10 +188,19 @@
    "payoutTotal": 1230,
    "betCount": 1,
    "season": 1
+  },
+  {
+   "date": "2026-12-17",
+   "pl": -1000,
+   "finalBalance": 1030,
+   "stakeTotal": 1000,
+   "payoutTotal": 0,
+   "betCount": 2,
+   "season": 1
   }
  ],
- "totalPl": -73200,
- "dayCount": 21,
+ "totalPl": -74200,
+ "dayCount": 22,
  "plusDays": 6,
  "seasons": [
   {
@@ -202,7 +211,7 @@
    "deadlineDays": 30,
    "deadlineDate": "2027-01-09",
    "result": null,
-   "finalBalance": 1430,
+   "finalBalance": 1030,
    "days": 7,
    "stakeTotal": 10200,
    "payoutTotal": 1230
