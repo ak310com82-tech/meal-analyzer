@@ -220,10 +220,10 @@
    "deadlineDays": 30,
    "deadlineDate": "2027-01-09",
    "result": null,
-   "finalBalance": 430,
+   "finalBalance": 800,
    "days": 9,
    "stakeTotal": 11000,
-   "payoutTotal": 1230
+   "payoutTotal": 1800
   }
  ]
 }
