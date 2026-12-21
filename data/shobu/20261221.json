@@ -51,17 +51,17 @@
    "unit": 100,
    "stake": 200,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 1310,
+   "balanceAfter": 1310,
    "reason": "本命84%、鉄板級、目標150,000円まであと149,800円、買い目の合成オッズ21.5倍、不足分から逆算して1点100円。"
   }
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "1レースを精算し、的中0本。現在の残高は0円。第1期、目標150,000円まであと149,800円（期限まであと20日）。",
+ "comment": "2レースを精算し、的中1本。最大の的中は若松7Rの払戻1,310円。現在の残高は1,310円。第1期、目標150,000円まであと148,690円（期限まであと20日）。",
  "notes": [],
- "updated": "2026-12-21T20:14:19+09:00",
+ "updated": "2026-12-21T20:54:26+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -70,9 +70,9 @@
   "endDate": "2027-01-09",
   "daysLeft": 20,
   "openingBalance": 400,
-  "balance": 0,
-  "settledBalance": 200,
-  "remaining": 149800,
+  "balance": 1310,
+  "settledBalance": 1310,
+  "remaining": 148690,
   "closed": null
  }
 }
