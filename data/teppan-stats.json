@@ -1,12 +1,33 @@
 {
- "updated": "2026-12-21T08:31:02+09:00",
+ "eras": {
+  "teppan": {
+   "days": 30,
+   "races": 90,
+   "hits": 36,
+   "hitRate": 40.0,
+   "roi": 53.7,
+   "stake": 54000,
+   "pay": 28990
+  },
+  "atamaKatai": {
+   "days": 0,
+   "races": 0,
+   "hits": 0,
+   "hitRate": 0.0,
+   "roi": 0.0,
+   "stake": 0,
+   "pay": 0
+  }
+ },
+ "newEraFrom": "2026-12-22",
+ "updated": "2026-12-22T08:31:06+09:00",
  "from": "2026-11-22",
- "to": "2026-12-20",
- "days": 29,
- "races": 87,
- "hits": 35,
- "hitRate": 40.2,
- "roi": 53.0,
- "stake": 52200,
- "pay": 27680
+ "to": "2026-12-21",
+ "days": 30,
+ "races": 90,
+ "hits": 36,
+ "hitRate": 40.0,
+ "roi": 53.7,
+ "stake": 54000,
+ "pay": 28990
 }
