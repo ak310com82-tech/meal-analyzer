@@ -14,9 +14,9 @@
    "unit": 300,
    "stake": 300,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "hit",
+   "payout": 2400,
+   "balanceAfter": 3210,
    "reason": "本命89%、頭堅い級、目標150,000円まであと148,890円、買い目の合成オッズ11.4倍、不足分から逆算して1点300円。"
   },
   {
@@ -58,9 +58,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "第1期、目標150,000円まであと148,890円（期限まであと18日）。",
+ "comment": "1レースを精算し、的中1本。最大の的中は唐津1Rの払戻2,400円。現在の残高は3,210円。第1期、目標150,000円まであと146,790円（期限まであと18日）。",
  "notes": [],
- "updated": "2026-12-23T08:24:38+09:00",
+ "updated": "2026-12-23T09:24:27+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -69,9 +69,9 @@
   "endDate": "2027-01-09",
   "daysLeft": 18,
   "openingBalance": 1110,
-  "balance": 810,
-  "settledBalance": 1110,
-  "remaining": 148890,
+  "balance": 3210,
+  "settledBalance": 3210,
+  "remaining": 146790,
   "closed": null
  }
 }
