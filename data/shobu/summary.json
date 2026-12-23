@@ -260,13 +260,13 @@
   {
    "no": 1,
    "startDate": "2026-12-11",
-   "endDate": "2026-12-23",
+   "endDate": "2026-12-24",
    "target": 150000,
    "deadlineDays": 30,
    "deadlineDate": "2027-01-09",
    "result": null,
    "finalBalance": 3210,
-   "days": 13,
+   "days": 14,
    "stakeTotal": 12300,
    "payoutTotal": 5510
   }
