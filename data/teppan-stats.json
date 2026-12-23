@@ -10,24 +10,24 @@
    "pay": 28990
   },
   "atamaKatai": {
-   "days": 1,
-   "races": 3,
-   "hits": 2,
-   "hitRate": 66.7,
-   "roi": 45.0,
-   "stake": 1800,
-   "pay": 810
+   "days": 2,
+   "races": 6,
+   "hits": 5,
+   "hitRate": 83.3,
+   "roi": 63.6,
+   "stake": 3600,
+   "pay": 2290
   }
  },
  "newEraFrom": "2026-12-22",
- "updated": "2026-12-23T08:31:06+09:00",
+ "updated": "2026-12-24T08:31:14+09:00",
  "from": "2026-11-22",
- "to": "2026-12-22",
- "days": 31,
- "races": 93,
- "hits": 38,
- "hitRate": 40.9,
- "roi": 53.4,
- "stake": 55800,
- "pay": 29800
+ "to": "2026-12-23",
+ "days": 32,
+ "races": 96,
+ "hits": 41,
+ "hitRate": 42.7,
+ "roi": 54.3,
+ "stake": 57600,
+ "pay": 31280
 }
