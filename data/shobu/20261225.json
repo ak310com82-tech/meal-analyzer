@@ -29,13 +29,13 @@
     "1-2-3"
    ],
    "points": 2,
-   "unit": 0,
-   "stake": 0,
+   "unit": 100,
+   "stake": 200,
    "mode": "通常",
-   "status": "planned",
+   "status": "pending",
    "payout": null,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命87%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+   "reason": "本命87%、頭堅い級、目標150,000円まであと148,790円、買い目の合成オッズ10.8倍、不足分から逆算して1点100円。"
   },
   {
    "venue": 22,
@@ -58,9 +58,9 @@
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "1レースを精算し、的中0本。現在の残高は1,210円。第1期、目標150,000円まであと148,790円（期限まであと16日）。",
+ "comment": "1レースを精算し、的中0本。現在の残高は1,010円。第1期、目標150,000円まであと148,790円（期限まであと16日）。",
  "notes": [],
- "updated": "2026-12-25T10:54:27+09:00",
+ "updated": "2026-12-25T11:04:20+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -69,7 +69,7 @@
   "endDate": "2027-01-09",
   "daysLeft": 16,
   "openingBalance": 1710,
-  "balance": 1210,
+  "balance": 1010,
   "settledBalance": 1210,
   "remaining": 148790,
   "closed": null
