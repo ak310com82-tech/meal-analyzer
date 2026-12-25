@@ -2,6 +2,10 @@
  "date": "2026-12-25",
  "cancelled": [
   {
+   "stad": 15,
+   "race": 9
+  },
+  {
    "stad": 24,
    "race": 5
   },
