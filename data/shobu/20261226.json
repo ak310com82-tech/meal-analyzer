@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-26",
+ "start": 710,
+ "bets": [
+  {
+   "venue": 13,
+   "venueName": "尼崎",
+   "race": 5,
+   "deadline": "2026-12-26T12:37:00+09:00",
+   "picks": [
+    "1-4-2",
+    "1-2-4"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命90%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  },
+  {
+   "venue": 13,
+   "venueName": "尼崎",
+   "race": 8,
+   "deadline": "2026-12-26T14:00:00+09:00",
+   "picks": [
+    "1-4-3",
+    "1-3-4"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命87%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  },
+  {
+   "venue": 3,
+   "venueName": "江戸川",
+   "race": 11,
+   "deadline": "2026-12-26T15:29:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命85%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  }
+ ],
+ "finalBalance": null,
+ "pl": null,
+ "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "notes": [],
+ "updated": "2026-12-26T07:34:21+09:00",
+ "season": {
+  "no": 1,
+  "startDate": "2026-12-11",
+  "target": 150000,
+  "deadlineDays": 30,
+  "endDate": "2027-01-09",
+  "daysLeft": 15,
+  "openingBalance": 710,
+  "balance": 710,
+  "settledBalance": 710,
+  "remaining": 149290,
+  "closed": null
+ }
+}
