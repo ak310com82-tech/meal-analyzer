@@ -278,10 +278,19 @@
    "payoutTotal": 0,
    "betCount": 2,
    "season": 1
+  },
+  {
+   "date": "2026-12-27",
+   "pl": -200,
+   "finalBalance": 110,
+   "stakeTotal": 200,
+   "payoutTotal": 0,
+   "betCount": 1,
+   "season": 1
   }
  ],
- "totalPl": -74920,
- "dayCount": 31,
+ "totalPl": -75120,
+ "dayCount": 32,
  "plusDays": 9,
  "seasons": [
   {
