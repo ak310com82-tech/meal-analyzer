@@ -291,8 +291,8 @@
    "target": 150000,
    "deadlineDays": 30,
    "deadlineDate": "2027-01-09",
-   "result": null,
-   "finalBalance": 310,
+   "result": "bust",
+   "finalBalance": 110,
    "days": 17,
    "stakeTotal": 15400,
    "payoutTotal": 5510

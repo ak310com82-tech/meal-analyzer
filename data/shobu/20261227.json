@@ -33,9 +33,9 @@
    "unit": 100,
    "stake": 200,
    "mode": "通常",
-   "status": "pending",
-   "payout": null,
-   "balanceAfter": null,
+   "status": "miss",
+   "payout": 0,
+   "balanceAfter": 110,
    "reason": "本命85%、頭堅い級、目標150,000円まであと149,690円、買い目の合成オッズ19.6倍、不足分から逆算して1点100円。"
   },
   {
@@ -51,17 +51,19 @@
    "unit": 0,
    "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命85%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+   "reason": "残高が尽きたため見送り。"
   }
  ],
  "finalBalance": null,
  "pl": null,
- "comment": "第1期、目標150,000円まであと149,690円（期限まであと14日）。",
- "notes": [],
- "updated": "2026-12-27T19:14:29+09:00",
+ "comment": "1レースを精算し、的中0本。現在の残高は110円。第1期は残高が尽きて終了（最終残高110円）。",
+ "notes": [
+  "残高110円と賭けられる金額を割り込んだため、第1期はここで終了し、次の日記日から新しい期を1万円で始める。"
+ ],
+ "updated": "2026-12-27T19:54:23+09:00",
  "season": {
   "no": 1,
   "startDate": "2026-12-11",
@@ -71,8 +73,12 @@
   "daysLeft": 14,
   "openingBalance": 310,
   "balance": 110,
-  "settledBalance": 310,
-  "remaining": 149690,
-  "closed": null
+  "settledBalance": 110,
+  "remaining": 149890,
+  "closed": {
+   "result": "bust",
+   "date": "2026-12-27",
+   "finalBalance": 110
+  }
  }
 }
