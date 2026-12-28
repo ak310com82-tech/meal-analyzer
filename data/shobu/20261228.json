@@ -50,17 +50,17 @@
    "unit": 0,
    "stake": 0,
    "mode": "通常",
-   "status": "planned",
-   "payout": null,
+   "status": "passed",
+   "payout": 0,
    "balanceAfter": null,
-   "reason": "朝の見立て：本命90%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+   "reason": "締切前にオッズが届かず、期待値の判定ができなかったため見送り。"
   }
  ],
  "finalBalance": null,
  "pl": null,
  "comment": "2レースを精算し、的中0本。現在の残高は4,900円。第2期、目標150,000円まであと145,100円（期限まであと30日）。",
  "notes": [],
- "updated": "2026-12-28T14:24:20+09:00",
+ "updated": "2026-12-28T15:44:45+09:00",
  "season": {
   "no": 2,
   "startDate": "2026-12-28",
