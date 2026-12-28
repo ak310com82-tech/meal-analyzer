@@ -1,405 +1,405 @@
 {
- "updated": "2026-12-27T21:11:54+09:00",
+ "updated": "2026-12-28T21:11:59+09:00",
  "from": "2026-10-01",
- "to": "2026-12-26",
+ "to": "2026-12-27",
  "venues": {
   "1": {
-   "races": 427,
+   "races": 439,
    "hits": 59,
-   "hitRate": 13.8,
-   "roi": 72.6,
+   "hitRate": 13.4,
+   "roi": 70.3,
    "byRace": {
     "1": {
+     "races": 39,
+     "hits": 7,
+     "hitRate": 17.9,
+     "roi": 109.2
+    },
+    "2": {
+     "races": 39,
+     "hits": 6,
+     "hitRate": 15.4,
+     "roi": 52.1
+    },
+    "3": {
+     "races": 40,
+     "hits": 5,
+     "hitRate": 12.5,
+     "roi": 65.4
+    },
+    "4": {
+     "races": 41,
+     "hits": 4,
+     "hitRate": 9.8,
+     "roi": 40.2
+    },
+    "5": {
+     "races": 39,
+     "hits": 4,
+     "hitRate": 10.3,
+     "roi": 62.4
+    },
+    "6": {
+     "races": 22,
+     "hits": 1,
+     "hitRate": 4.5,
+     "roi": 36.7
+    },
+    "7": {
+     "races": 39,
+     "hits": 8,
+     "hitRate": 20.5,
+     "roi": 109.6
+    },
+    "8": {
+     "races": 35,
+     "hits": 2,
+     "hitRate": 5.7,
+     "roi": 52.5
+    },
+    "9": {
+     "races": 37,
+     "hits": 2,
+     "hitRate": 5.4,
+     "roi": 29.5
+    },
+    "10": {
+     "races": 37,
+     "hits": 6,
+     "hitRate": 16.2,
+     "roi": 100.5
+    },
+    "11": {
      "races": 38,
      "hits": 7,
      "hitRate": 18.4,
-     "roi": 111.2
-    },
-    "2": {
-     "races": 38,
-     "hits": 6,
-     "hitRate": 15.8,
-     "roi": 53.7
-    },
-    "3": {
-     "races": 39,
-     "hits": 5,
-     "hitRate": 12.8,
-     "roi": 67.7
-    },
-    "4": {
-     "races": 40,
-     "hits": 4,
-     "hitRate": 10.0,
-     "roi": 41.0
-    },
-    "5": {
-     "races": 38,
-     "hits": 4,
-     "hitRate": 10.5,
-     "roi": 64.8
-    },
-    "6": {
-     "races": 21,
-     "hits": 1,
-     "hitRate": 4.8,
-     "roi": 37.8
-    },
-    "7": {
-     "races": 38,
-     "hits": 8,
-     "hitRate": 21.1,
-     "roi": 112.4
-    },
-    "8": {
-     "races": 34,
-     "hits": 2,
-     "hitRate": 5.9,
-     "roi": 55.5
-    },
-    "9": {
-     "races": 36,
-     "hits": 2,
-     "hitRate": 5.6,
-     "roi": 30.3
-    },
-    "10": {
-     "races": 36,
-     "hits": 6,
-     "hitRate": 16.7,
-     "roi": 106.0
-    },
-    "11": {
-     "races": 37,
-     "hits": 7,
-     "hitRate": 18.9,
-     "roi": 114.3
+     "roi": 111.4
     },
     "12": {
-     "races": 32,
+     "races": 33,
      "hits": 7,
-     "hitRate": 21.9,
-     "roi": 102.3
+     "hitRate": 21.2,
+     "roi": 97.1
     }
    }
   },
   "2": {
-   "races": 594,
-   "hits": 86,
-   "hitRate": 14.5,
-   "roi": 74.8,
+   "races": 606,
+   "hits": 90,
+   "hitRate": 14.9,
+   "roi": 76.0,
    "byRace": {
     "1": {
-     "races": 50,
-     "hits": 7,
-     "hitRate": 14.0,
-     "roi": 74.5
+     "races": 51,
+     "hits": 8,
+     "hitRate": 15.7,
+     "roi": 80.2
     },
     "2": {
-     "races": 51,
+     "races": 52,
      "hits": 11,
-     "hitRate": 21.6,
-     "roi": 113.2
+     "hitRate": 21.2,
+     "roi": 110.6
     },
     "3": {
-     "races": 50,
+     "races": 51,
      "hits": 4,
-     "hitRate": 8.0,
-     "roi": 43.1
+     "hitRate": 7.8,
+     "roi": 42.3
     },
     "4": {
-     "races": 50,
-     "hits": 4,
-     "hitRate": 8.0,
-     "roi": 31.5
+     "races": 51,
+     "hits": 5,
+     "hitRate": 9.8,
+     "roi": 43.8
     },
     "5": {
-     "races": 50,
+     "races": 51,
      "hits": 7,
-     "hitRate": 14.0,
-     "roi": 64.8
+     "hitRate": 13.7,
+     "roi": 63.6
     },
     "6": {
-     "races": 51,
+     "races": 52,
      "hits": 6,
-     "hitRate": 11.8,
-     "roi": 72.0
+     "hitRate": 11.5,
+     "roi": 70.0
     },
     "7": {
-     "races": 42,
-     "hits": 2,
-     "hitRate": 4.8,
-     "roi": 22.7
+     "races": 43,
+     "hits": 3,
+     "hitRate": 7.0,
+     "roi": 28.2
     },
     "8": {
-     "races": 51,
+     "races": 52,
      "hits": 11,
-     "hitRate": 21.6,
-     "roi": 81.2
+     "hitRate": 21.2,
+     "roi": 80.4
     },
     "9": {
-     "races": 51,
-     "hits": 10,
-     "hitRate": 19.6,
-     "roi": 99.8
+     "races": 52,
+     "hits": 11,
+     "hitRate": 21.2,
+     "roi": 104.2
     },
     "10": {
-     "races": 49,
-     "hits": 7,
-     "hitRate": 14.3,
-     "roi": 110.3
-    },
-    "11": {
-     "races": 49,
-     "hits": 10,
-     "hitRate": 20.4,
-     "roi": 115.2
-    },
-    "12": {
      "races": 50,
      "hits": 7,
      "hitRate": 14.0,
-     "roi": 56.0
+     "roi": 109.5
+    },
+    "11": {
+     "races": 50,
+     "hits": 10,
+     "hitRate": 20.0,
+     "roi": 111.1
+    },
+    "12": {
+     "races": 51,
+     "hits": 7,
+     "hitRate": 13.7,
+     "roi": 55.1
     }
    }
   },
   "3": {
-   "races": 550,
-   "hits": 90,
-   "hitRate": 16.4,
-   "roi": 86.1,
+   "races": 562,
+   "hits": 91,
+   "hitRate": 16.2,
+   "roi": 84.7,
    "byRace": {
     "1": {
-     "races": 46,
+     "races": 47,
      "hits": 3,
-     "hitRate": 6.5,
-     "roi": 43.7
+     "hitRate": 6.4,
+     "roi": 42.9
     },
     "2": {
-     "races": 46,
+     "races": 47,
      "hits": 5,
-     "hitRate": 10.9,
-     "roi": 53.4
+     "hitRate": 10.6,
+     "roi": 53.1
     },
     "3": {
+     "races": 48,
+     "hits": 10,
+     "hitRate": 20.8,
+     "roi": 133.7
+    },
+    "4": {
      "races": 47,
      "hits": 10,
      "hitRate": 21.3,
-     "roi": 137.8
-    },
-    "4": {
-     "races": 46,
-     "hits": 10,
-     "hitRate": 21.7,
-     "roi": 109.9
+     "roi": 107.4
     },
     "5": {
+     "races": 48,
+     "hits": 9,
+     "hitRate": 18.8,
+     "roi": 56.8
+    },
+    "6": {
      "races": 47,
      "hits": 9,
      "hitRate": 19.1,
-     "roi": 58.8
-    },
-    "6": {
-     "races": 46,
-     "hits": 8,
-     "hitRate": 17.4,
-     "roi": 87.3
+     "roi": 88.2
     },
     "7": {
-     "races": 46,
+     "races": 47,
      "hits": 7,
-     "hitRate": 15.2,
-     "roi": 92.9
+     "hitRate": 14.9,
+     "roi": 91.8
     },
     "8": {
-     "races": 44,
+     "races": 45,
      "hits": 7,
-     "hitRate": 15.9,
-     "roi": 91.2
+     "hitRate": 15.6,
+     "roi": 89.9
     },
     "9": {
-     "races": 46,
+     "races": 47,
      "hits": 7,
-     "hitRate": 15.2,
-     "roi": 80.0
+     "hitRate": 14.9,
+     "roi": 77.2
     },
     "10": {
-     "races": 46,
+     "races": 47,
      "hits": 9,
-     "hitRate": 19.6,
-     "roi": 105.9
+     "hitRate": 19.1,
+     "roi": 104.1
     },
     "11": {
-     "races": 46,
+     "races": 47,
      "hits": 7,
-     "hitRate": 15.2,
-     "roi": 66.7
+     "hitRate": 14.9,
+     "roi": 66.1
     },
     "12": {
-     "races": 44,
+     "races": 45,
      "hits": 8,
-     "hitRate": 18.2,
-     "roi": 101.4
+     "hitRate": 17.8,
+     "roi": 99.5
     }
    }
   },
   "4": {
-   "races": 378,
-   "hits": 53,
-   "hitRate": 14.0,
-   "roi": 78.6,
+   "races": 390,
+   "hits": 56,
+   "hitRate": 14.4,
+   "roi": 78.0,
    "byRace": {
     "1": {
-     "races": 33,
+     "races": 34,
      "hits": 4,
-     "hitRate": 12.1,
-     "roi": 76.0
+     "hitRate": 11.8,
+     "roi": 74.3
     },
     "2": {
-     "races": 33,
+     "races": 34,
      "hits": 5,
-     "hitRate": 15.2,
-     "roi": 124.6
+     "hitRate": 14.7,
+     "roi": 121.1
     },
     "3": {
-     "races": 31,
+     "races": 32,
      "hits": 2,
-     "hitRate": 6.5,
-     "roi": 35.5
+     "hitRate": 6.2,
+     "roi": 33.6
     },
     "4": {
-     "races": 32,
-     "hits": 4,
-     "hitRate": 12.5,
-     "roi": 62.6
-    },
-    "5": {
-     "races": 29,
-     "hits": 8,
-     "hitRate": 27.6,
-     "roi": 151.3
-    },
-    "6": {
-     "races": 32,
-     "hits": 5,
-     "hitRate": 15.6,
-     "roi": 98.2
-    },
-    "7": {
      "races": 33,
      "hits": 5,
      "hitRate": 15.2,
-     "roi": 40.0
+     "roi": 71.4
+    },
+    "5": {
+     "races": 30,
+     "hits": 8,
+     "hitRate": 26.7,
+     "roi": 147.5
+    },
+    "6": {
+     "races": 33,
+     "hits": 5,
+     "hitRate": 15.2,
+     "roi": 95.8
+    },
+    "7": {
+     "races": 34,
+     "hits": 5,
+     "hitRate": 14.7,
+     "roi": 38.0
     },
     "8": {
-     "races": 33,
+     "races": 34,
      "hits": 8,
-     "hitRate": 24.2,
-     "roi": 149.2
+     "hitRate": 23.5,
+     "roi": 145.2
     },
     "9": {
-     "races": 33,
+     "races": 34,
      "hits": 2,
-     "hitRate": 6.1,
-     "roi": 24.9
+     "hitRate": 5.9,
+     "roi": 24.4
     },
     "10": {
+     "races": 31,
+     "hits": 4,
+     "hitRate": 12.9,
+     "roi": 38.4
+    },
+    "11": {
      "races": 30,
      "hits": 3,
      "hitRate": 10.0,
-     "roi": 32.7
-    },
-    "11": {
-     "races": 29,
-     "hits": 3,
-     "hitRate": 10.3,
-     "roi": 53.1
+     "roi": 50.9
     },
     "12": {
-     "races": 30,
-     "hits": 4,
-     "hitRate": 13.3,
-     "roi": 96.7
+     "races": 31,
+     "hits": 5,
+     "hitRate": 16.1,
+     "roi": 100.9
     }
    }
   },
   "5": {
-   "races": 460,
-   "hits": 86,
-   "hitRate": 18.7,
-   "roi": 96.6,
+   "races": 472,
+   "hits": 90,
+   "hitRate": 19.1,
+   "roi": 96.4,
    "byRace": {
     "1": {
+     "races": 42,
+     "hits": 10,
+     "hitRate": 23.8,
+     "roi": 113.6
+    },
+    "2": {
      "races": 41,
      "hits": 9,
      "hitRate": 22.0,
-     "roi": 112.5
-    },
-    "2": {
-     "races": 40,
-     "hits": 9,
-     "hitRate": 22.5,
-     "roi": 114.9
+     "roi": 112.8
     },
     "3": {
-     "races": 38,
+     "races": 39,
      "hits": 7,
-     "hitRate": 18.4,
-     "roi": 71.0
+     "hitRate": 17.9,
+     "roi": 68.3
     },
     "4": {
-     "races": 40,
+     "races": 41,
      "hits": 7,
-     "hitRate": 17.5,
-     "roi": 91.9
+     "hitRate": 17.1,
+     "roi": 90.1
     },
     "5": {
-     "races": 39,
-     "hits": 5,
-     "hitRate": 12.8,
-     "roi": 55.0
+     "races": 40,
+     "hits": 6,
+     "hitRate": 15.0,
+     "roi": 59.3
     },
     "6": {
-     "races": 37,
+     "races": 38,
      "hits": 6,
-     "hitRate": 16.2,
-     "roi": 57.8
+     "hitRate": 15.8,
+     "roi": 55.3
     },
     "7": {
-     "races": 37,
+     "races": 38,
      "hits": 10,
-     "hitRate": 27.0,
-     "roi": 95.0
+     "hitRate": 26.3,
+     "roi": 90.2
     },
     "8": {
-     "races": 38,
-     "hits": 7,
-     "hitRate": 18.4,
-     "roi": 146.1
+     "races": 39,
+     "hits": 8,
+     "hitRate": 20.5,
+     "roi": 145.3
     },
     "9": {
-     "races": 39,
+     "races": 40,
      "hits": 6,
-     "hitRate": 15.4,
-     "roi": 54.8
+     "hitRate": 15.0,
+     "roi": 53.7
     },
     "10": {
-     "races": 37,
+     "races": 38,
      "hits": 9,
-     "hitRate": 24.3,
-     "roi": 128.3
+     "hitRate": 23.7,
+     "roi": 126.4
     },
     "11": {
-     "races": 37,
-     "hits": 5,
-     "hitRate": 13.5,
-     "roi": 175.1
+     "races": 38,
+     "hits": 6,
+     "hitRate": 15.8,
+     "roi": 193.2
     },
     "12": {
-     "races": 37,
+     "races": 38,
      "hits": 6,
-     "hitRate": 16.2,
-     "roi": 126.2
+     "hitRate": 15.8,
+     "roi": 122.9
     }
    }
   },
@@ -484,76 +484,76 @@
    }
   },
   "7": {
-   "races": 487,
-   "hits": 60,
-   "hitRate": 12.3,
-   "roi": 70.2,
+   "races": 498,
+   "hits": 61,
+   "hitRate": 12.2,
+   "roi": 68.8,
    "byRace": {
     "1": {
-     "races": 43,
+     "races": 44,
      "hits": 4,
-     "hitRate": 9.3,
-     "roi": 42.0
+     "hitRate": 9.1,
+     "roi": 41.7
     },
     "2": {
-     "races": 44,
+     "races": 45,
      "hits": 10,
-     "hitRate": 22.7,
-     "roi": 143.6
+     "hitRate": 22.2,
+     "roi": 140.3
     },
     "3": {
-     "races": 43,
+     "races": 44,
      "hits": 4,
-     "hitRate": 9.3,
-     "roi": 75.3
+     "hitRate": 9.1,
+     "roi": 72.5
     },
     "4": {
-     "races": 42,
+     "races": 43,
      "hits": 5,
-     "hitRate": 11.9,
-     "roi": 43.4
+     "hitRate": 11.6,
+     "roi": 42.5
     },
     "5": {
-     "races": 42,
+     "races": 43,
      "hits": 7,
-     "hitRate": 16.7,
-     "roi": 76.2
+     "hitRate": 16.3,
+     "roi": 73.0
     },
     "6": {
+     "races": 44,
+     "hits": 4,
+     "hitRate": 9.1,
+     "roi": 39.5
+    },
+    "7": {
      "races": 43,
      "hits": 4,
      "hitRate": 9.3,
-     "roi": 41.4
-    },
-    "7": {
-     "races": 42,
-     "hits": 4,
-     "hitRate": 9.5,
-     "roi": 56.8
+     "roi": 54.9
     },
     "8": {
-     "races": 37,
-     "hits": 7,
-     "hitRate": 18.9,
-     "roi": 121.2
+     "races": 38,
+     "hits": 8,
+     "hitRate": 21.1,
+     "roi": 127.4
     },
     "9": {
-     "races": 39,
+     "races": 40,
      "hits": 4,
-     "hitRate": 10.3,
-     "roi": 48.5
+     "hitRate": 10.0,
+     "roi": 45.3
     },
     "10": {
+     "races": 38,
+     "hits": 4,
+     "hitRate": 10.5,
+     "roi": 47.2
+    },
+    "11": {
      "races": 37,
      "hits": 4,
      "hitRate": 10.8,
-     "roi": 48.6
-    },
-    "11": {
-     "races": 36,
-     "hits": 4,
-     "hitRate": 11.1,
-     "roi": 52.0
+     "roi": 51.2
     },
     "12": {
      "races": 39,
@@ -564,22 +564,22 @@
    }
   },
   "8": {
-   "races": 573,
-   "hits": 89,
-   "hitRate": 15.5,
-   "roi": 74.0,
+   "races": 584,
+   "hits": 91,
+   "hitRate": 15.6,
+   "roi": 73.5,
    "byRace": {
     "1": {
-     "races": 45,
+     "races": 46,
      "hits": 5,
-     "hitRate": 11.1,
-     "roi": 84.1
+     "hitRate": 10.9,
+     "roi": 82.3
     },
     "2": {
-     "races": 51,
-     "hits": 9,
-     "hitRate": 17.6,
-     "roi": 56.3
+     "races": 52,
+     "hits": 10,
+     "hitRate": 19.2,
+     "roi": 60.9
     },
     "3": {
      "races": 51,
@@ -588,58 +588,58 @@
      "roi": 46.7
     },
     "4": {
-     "races": 49,
+     "races": 50,
      "hits": 5,
-     "hitRate": 10.2,
-     "roi": 33.8
+     "hitRate": 10.0,
+     "roi": 32.9
     },
     "5": {
-     "races": 47,
-     "hits": 6,
-     "hitRate": 12.8,
-     "roi": 36.8
+     "races": 48,
+     "hits": 7,
+     "hitRate": 14.6,
+     "roi": 39.8
     },
     "6": {
-     "races": 48,
+     "races": 49,
      "hits": 13,
-     "hitRate": 27.1,
-     "roi": 133.1
+     "hitRate": 26.5,
+     "roi": 130.4
     },
     "7": {
+     "races": 50,
+     "hits": 8,
+     "hitRate": 16.0,
+     "roi": 88.6
+    },
+    "8": {
      "races": 49,
      "hits": 8,
      "hitRate": 16.3,
-     "roi": 89.7
-    },
-    "8": {
-     "races": 48,
-     "hits": 8,
-     "hitRate": 16.7,
-     "roi": 93.6
+     "roi": 91.8
     },
     "9": {
-     "races": 48,
+     "races": 49,
      "hits": 8,
-     "hitRate": 16.7,
-     "roi": 58.5
+     "hitRate": 16.3,
+     "roi": 57.6
     },
     "10": {
-     "races": 49,
+     "races": 50,
      "hits": 7,
-     "hitRate": 14.3,
-     "roi": 142.6
+     "hitRate": 14.0,
+     "roi": 135.0
     },
     "11": {
-     "races": 44,
+     "races": 45,
      "hits": 6,
-     "hitRate": 13.6,
-     "roi": 84.0
+     "hitRate": 13.3,
+     "roi": 80.6
     },
     "12": {
-     "races": 44,
+     "races": 45,
      "hits": 7,
-     "hitRate": 15.9,
-     "roi": 90.8
+     "hitRate": 15.6,
+     "roi": 89.6
     }
    }
   },
@@ -724,82 +724,82 @@
    }
   },
   "10": {
-   "races": 518,
-   "hits": 83,
-   "hitRate": 16.0,
-   "roi": 76.0,
+   "races": 530,
+   "hits": 86,
+   "hitRate": 16.2,
+   "roi": 75.3,
    "byRace": {
     "1": {
-     "races": 40,
+     "races": 41,
      "hits": 5,
-     "hitRate": 12.5,
-     "roi": 62.5
+     "hitRate": 12.2,
+     "roi": 61.5
     },
     "2": {
-     "races": 43,
-     "hits": 7,
-     "hitRate": 16.3,
-     "roi": 42.1
-    },
-    "3": {
      "races": 44,
      "hits": 8,
      "hitRate": 18.2,
-     "roi": 83.7
+     "roi": 48.8
+    },
+    "3": {
+     "races": 45,
+     "hits": 9,
+     "hitRate": 20.0,
+     "roi": 86.5
     },
     "4": {
-     "races": 44,
-     "hits": 5,
-     "hitRate": 11.4,
-     "roi": 84.7
-    },
-    "5": {
      "races": 45,
      "hits": 5,
      "hitRate": 11.1,
-     "roi": 66.4
+     "roi": 81.6
+    },
+    "5": {
+     "races": 46,
+     "hits": 5,
+     "hitRate": 10.9,
+     "roi": 65.5
     },
     "6": {
-     "races": 45,
+     "races": 46,
      "hits": 8,
-     "hitRate": 17.8,
-     "roi": 70.7
+     "hitRate": 17.4,
+     "roi": 69.9
     },
     "7": {
-     "races": 44,
+     "races": 45,
      "hits": 4,
-     "hitRate": 9.1,
-     "roi": 40.1
+     "hitRate": 8.9,
+     "roi": 38.9
     },
     "8": {
-     "races": 45,
+     "races": 46,
      "hits": 10,
-     "hitRate": 22.2,
-     "roi": 102.0
+     "hitRate": 21.7,
+     "roi": 101.4
     },
     "9": {
-     "races": 45,
+     "races": 46,
      "hits": 8,
-     "hitRate": 17.8,
-     "roi": 109.0
+     "hitRate": 17.4,
+     "roi": 106.4
     },
     "10": {
-     "races": 42,
+     "races": 43,
      "hits": 9,
-     "hitRate": 21.4,
-     "roi": 97.7
+     "hitRate": 20.9,
+     "roi": 93.4
     },
     "11": {
-     "races": 42,
+     "races": 43,
      "hits": 8,
-     "hitRate": 19.0,
-     "roi": 78.3
+     "hitRate": 18.6,
+     "roi": 75.7
     },
     "12": {
-     "races": 39,
-     "hits": 6,
-     "hitRate": 15.4,
-     "roi": 54.1
+     "races": 40,
+     "hits": 7,
+     "hitRate": 17.5,
+     "roi": 58.0
     }
    }
   },
@@ -884,10 +884,10 @@
    }
   },
   "12": {
-   "races": 469,
-   "hits": 61,
-   "hitRate": 13.0,
-   "roi": 62.3,
+   "races": 480,
+   "hits": 62,
+   "hitRate": 12.9,
+   "roi": 61.9,
    "byRace": {
     "1": {
      "races": 37,
@@ -896,144 +896,144 @@
      "roi": 0.0
     },
     "2": {
-     "races": 41,
+     "races": 42,
      "hits": 4,
-     "hitRate": 9.8,
-     "roi": 36.4
+     "hitRate": 9.5,
+     "roi": 35.5
     },
     "3": {
-     "races": 41,
+     "races": 42,
      "hits": 6,
-     "hitRate": 14.6,
-     "roi": 40.6
+     "hitRate": 14.3,
+     "roi": 39.4
     },
     "4": {
-     "races": 41,
+     "races": 42,
      "hits": 6,
-     "hitRate": 14.6,
-     "roi": 93.8
+     "hitRate": 14.3,
+     "roi": 90.6
     },
     "5": {
-     "races": 39,
+     "races": 40,
      "hits": 5,
-     "hitRate": 12.8,
-     "roi": 59.5
+     "hitRate": 12.5,
+     "roi": 58.9
     },
     "6": {
-     "races": 40,
+     "races": 41,
      "hits": 3,
-     "hitRate": 7.5,
-     "roi": 20.0
+     "hitRate": 7.3,
+     "roi": 19.7
     },
     "7": {
-     "races": 41,
+     "races": 42,
      "hits": 1,
      "hitRate": 2.4,
-     "roi": 9.1
+     "roi": 8.9
     },
     "8": {
-     "races": 41,
-     "hits": 10,
-     "hitRate": 24.4,
-     "roi": 126.2
+     "races": 42,
+     "hits": 11,
+     "hitRate": 26.2,
+     "roi": 133.9
     },
     "9": {
-     "races": 39,
+     "races": 40,
      "hits": 8,
-     "hitRate": 20.5,
-     "roi": 107.2
+     "hitRate": 20.0,
+     "roi": 102.1
     },
     "10": {
-     "races": 38,
+     "races": 39,
      "hits": 9,
-     "hitRate": 23.7,
-     "roi": 128.1
+     "hitRate": 23.1,
+     "roi": 123.7
     },
     "11": {
-     "races": 39,
+     "races": 40,
      "hits": 4,
-     "hitRate": 10.3,
-     "roi": 74.9
+     "hitRate": 10.0,
+     "roi": 73.8
     },
     "12": {
-     "races": 32,
+     "races": 33,
      "hits": 5,
-     "hitRate": 15.6,
-     "roi": 112.8
+     "hitRate": 15.2,
+     "roi": 109.0
     }
    }
   },
   "13": {
-   "races": 637,
+   "races": 648,
    "hits": 125,
-   "hitRate": 19.6,
-   "roi": 86.6,
+   "hitRate": 19.3,
+   "roi": 85.0,
    "byRace": {
     "1": {
-     "races": 56,
+     "races": 57,
      "hits": 12,
-     "hitRate": 21.4,
-     "roi": 97.7
+     "hitRate": 21.1,
+     "roi": 95.6
     },
     "2": {
-     "races": 55,
-     "hits": 11,
-     "hitRate": 20.0,
-     "roi": 77.1
-    },
-    "3": {
      "races": 56,
      "hits": 11,
      "hitRate": 19.6,
-     "roi": 85.6
+     "roi": 75.8
+    },
+    "3": {
+     "races": 57,
+     "hits": 11,
+     "hitRate": 19.3,
+     "roi": 83.3
     },
     "4": {
-     "races": 54,
+     "races": 55,
      "hits": 12,
-     "hitRate": 22.2,
-     "roi": 84.2
+     "hitRate": 21.8,
+     "roi": 83.3
     },
     "5": {
-     "races": 51,
+     "races": 52,
      "hits": 8,
-     "hitRate": 15.7,
-     "roi": 50.9
+     "hitRate": 15.4,
+     "roi": 48.8
     },
     "6": {
-     "races": 49,
+     "races": 50,
      "hits": 8,
-     "hitRate": 16.3,
-     "roi": 77.2
+     "hitRate": 16.0,
+     "roi": 73.9
     },
     "7": {
-     "races": 50,
+     "races": 51,
      "hits": 15,
-     "hitRate": 30.0,
-     "roi": 128.8
+     "hitRate": 29.4,
+     "roi": 127.0
     },
     "8": {
-     "races": 53,
+     "races": 54,
      "hits": 14,
-     "hitRate": 26.4,
-     "roi": 133.0
+     "hitRate": 25.9,
+     "roi": 131.1
     },
     "9": {
-     "races": 54,
+     "races": 55,
      "hits": 8,
-     "hitRate": 14.8,
-     "roi": 73.2
+     "hitRate": 14.5,
+     "roi": 72.6
     },
     "10": {
-     "races": 55,
+     "races": 56,
      "hits": 9,
-     "hitRate": 16.4,
-     "roi": 90.2
+     "hitRate": 16.1,
+     "roi": 89.4
     },
     "11": {
-     "races": 51,
+     "races": 52,
      "hits": 10,
-     "hitRate": 19.6,
-     "roi": 72.5
+     "hitRate": 19.2,
+     "roi": 71.8
     },
     "12": {
      "races": 53,
@@ -1124,52 +1124,52 @@
    }
   },
   "15": {
-   "races": 479,
-   "hits": 71,
-   "hitRate": 14.8,
-   "roi": 78.5,
+   "races": 490,
+   "hits": 72,
+   "hitRate": 14.7,
+   "roi": 77.7,
    "byRace": {
     "1": {
-     "races": 43,
+     "races": 44,
      "hits": 7,
-     "hitRate": 16.3,
-     "roi": 147.8
+     "hitRate": 15.9,
+     "roi": 143.0
     },
     "2": {
-     "races": 44,
+     "races": 45,
      "hits": 5,
-     "hitRate": 11.4,
-     "roi": 64.7
+     "hitRate": 11.1,
+     "roi": 64.2
     },
     "3": {
-     "races": 42,
+     "races": 43,
      "hits": 5,
-     "hitRate": 11.9,
-     "roi": 58.1
+     "hitRate": 11.6,
+     "roi": 57.8
     },
     "4": {
-     "races": 42,
+     "races": 43,
      "hits": 4,
-     "hitRate": 9.5,
-     "roi": 95.4
+     "hitRate": 9.3,
+     "roi": 94.2
     },
     "5": {
+     "races": 45,
+     "hits": 6,
+     "hitRate": 13.3,
+     "roi": 45.0
+    },
+    "6": {
      "races": 44,
      "hits": 6,
      "hitRate": 13.6,
-     "roi": 45.5
-    },
-    "6": {
-     "races": 43,
-     "hits": 6,
-     "hitRate": 14.0,
-     "roi": 64.1
+     "roi": 63.6
     },
     "7": {
-     "races": 41,
+     "races": 42,
      "hits": 6,
-     "hitRate": 14.6,
-     "roi": 59.0
+     "hitRate": 14.3,
+     "roi": 58.1
     },
     "8": {
      "races": 33,
@@ -1178,28 +1178,28 @@
      "roi": 128.4
     },
     "9": {
-     "races": 39,
-     "hits": 11,
-     "hitRate": 28.2,
-     "roi": 109.2
+     "races": 40,
+     "hits": 12,
+     "hitRate": 30.0,
+     "roi": 114.3
     },
     "10": {
-     "races": 37,
+     "races": 38,
      "hits": 5,
-     "hitRate": 13.5,
-     "roi": 92.6
+     "hitRate": 13.2,
+     "roi": 87.4
     },
     "11": {
-     "races": 34,
+     "races": 35,
      "hits": 5,
-     "hitRate": 14.7,
-     "roi": 60.4
+     "hitRate": 14.3,
+     "roi": 59.6
     },
     "12": {
-     "races": 37,
+     "races": 38,
      "hits": 3,
-     "hitRate": 8.1,
-     "roi": 65.3
+     "hitRate": 7.9,
+     "roi": 63.6
     }
    }
   },
@@ -1284,76 +1284,76 @@
    }
   },
   "17": {
-   "races": 490,
-   "hits": 75,
-   "hitRate": 15.3,
-   "roi": 81.2,
+   "races": 501,
+   "hits": 77,
+   "hitRate": 15.4,
+   "roi": 80.5,
    "byRace": {
     "1": {
-     "races": 39,
+     "races": 40,
      "hits": 3,
-     "hitRate": 7.7,
-     "roi": 33.2
+     "hitRate": 7.5,
+     "roi": 32.1
     },
     "2": {
-     "races": 40,
-     "hits": 6,
-     "hitRate": 15.0,
-     "roi": 67.5
+     "races": 41,
+     "hits": 7,
+     "hitRate": 17.1,
+     "roi": 75.7
     },
     "3": {
-     "races": 44,
+     "races": 45,
      "hits": 12,
-     "hitRate": 27.3,
-     "roi": 158.0
+     "hitRate": 26.7,
+     "roi": 154.3
     },
     "4": {
-     "races": 43,
+     "races": 44,
      "hits": 6,
-     "hitRate": 14.0,
-     "roi": 49.3
+     "hitRate": 13.6,
+     "roi": 48.1
     },
     "5": {
-     "races": 43,
+     "races": 44,
      "hits": 8,
-     "hitRate": 18.6,
-     "roi": 77.6
+     "hitRate": 18.2,
+     "roi": 74.3
     },
     "6": {
-     "races": 41,
-     "hits": 5,
-     "hitRate": 12.2,
-     "roi": 39.8
-    },
-    "7": {
-     "races": 39,
-     "hits": 6,
-     "hitRate": 15.4,
-     "roi": 71.0
-    },
-    "8": {
-     "races": 39,
-     "hits": 8,
-     "hitRate": 20.5,
-     "roi": 120.6
-    },
-    "9": {
      "races": 42,
      "hits": 5,
      "hitRate": 11.9,
-     "roi": 79.6
+     "roi": 39.1
+    },
+    "7": {
+     "races": 40,
+     "hits": 7,
+     "hitRate": 17.5,
+     "roi": 73.7
+    },
+    "8": {
+     "races": 40,
+     "hits": 8,
+     "hitRate": 20.0,
+     "roi": 119.7
+    },
+    "9": {
+     "races": 43,
+     "hits": 5,
+     "hitRate": 11.6,
+     "roi": 77.4
     },
     "10": {
-     "races": 42,
+     "races": 43,
      "hits": 7,
-     "hitRate": 16.7,
-     "roi": 80.8
+     "hitRate": 16.3,
+     "roi": 78.3
     },
     "11": {
-     "races": 41,
+     "races": 42,
      "hits": 2,
-     "hitRate": 4.9,
-     "roi": 47.0
+     "hitRate": 4.8,
+     "roi": 46.5
     },
     "12": {
      "races": 37,
@@ -1364,9 +1364,9 @@
    }
   },
   "18": {
-   "races": 559,
-   "hits": 85,
-   "hitRate": 15.2,
+   "races": 569,
+   "hits": 87,
+   "hitRate": 15.3,
    "roi": 67.2,
    "byRace": {
     "1": {
@@ -1376,64 +1376,64 @@
      "roi": 25.0
     },
     "2": {
-     "races": 47,
-     "hits": 10,
-     "hitRate": 21.3,
-     "roi": 90.8
-    },
-    "3": {
-     "races": 49,
-     "hits": 6,
-     "hitRate": 12.2,
-     "roi": 49.7
-    },
-    "4": {
-     "races": 43,
-     "hits": 2,
-     "hitRate": 4.7,
-     "roi": 15.9
-    },
-    "5": {
-     "races": 49,
-     "hits": 5,
-     "hitRate": 10.2,
-     "roi": 44.2
-    },
-    "6": {
-     "races": 49,
-     "hits": 5,
-     "hitRate": 10.2,
-     "roi": 38.9
-    },
-    "7": {
      "races": 48,
      "hits": 10,
      "hitRate": 20.8,
-     "roi": 89.5
+     "roi": 89.1
+    },
+    "3": {
+     "races": 50,
+     "hits": 6,
+     "hitRate": 12.0,
+     "roi": 48.6
+    },
+    "4": {
+     "races": 44,
+     "hits": 3,
+     "hitRate": 6.8,
+     "roi": 26.9
+    },
+    "5": {
+     "races": 50,
+     "hits": 5,
+     "hitRate": 10.0,
+     "roi": 43.6
+    },
+    "6": {
+     "races": 50,
+     "hits": 5,
+     "hitRate": 10.0,
+     "roi": 38.2
+    },
+    "7": {
+     "races": 49,
+     "hits": 10,
+     "hitRate": 20.4,
+     "roi": 88.9
     },
     "8": {
-     "races": 46,
+     "races": 47,
      "hits": 7,
-     "hitRate": 15.2,
-     "roi": 62.1
+     "hitRate": 14.9,
+     "roi": 61.3
     },
     "9": {
-     "races": 48,
+     "races": 49,
      "hits": 9,
-     "hitRate": 18.8,
-     "roi": 66.2
+     "hitRate": 18.4,
+     "roi": 65.1
     },
     "10": {
-     "races": 47,
-     "hits": 13,
-     "hitRate": 27.7,
-     "roi": 113.0
+     "races": 48,
+     "hits": 14,
+     "hitRate": 29.2,
+     "roi": 114.3
     },
     "11": {
-     "races": 47,
+     "races": 48,
      "hits": 10,
-     "hitRate": 21.3,
-     "roi": 92.4
+     "hitRate": 20.8,
+     "roi": 91.8
     },
     "12": {
      "races": 45,
@@ -1524,52 +1524,52 @@
    }
   },
   "20": {
-   "races": 428,
-   "hits": 70,
-   "hitRate": 16.4,
-   "roi": 66.9,
+   "races": 438,
+   "hits": 73,
+   "hitRate": 16.7,
+   "roi": 69.5,
    "byRace": {
     "1": {
-     "races": 38,
+     "races": 39,
      "hits": 4,
-     "hitRate": 10.5,
-     "roi": 66.8
+     "hitRate": 10.3,
+     "roi": 65.1
     },
     "2": {
-     "races": 39,
+     "races": 40,
      "hits": 7,
-     "hitRate": 17.9,
-     "roi": 90.4
+     "hitRate": 17.5,
+     "roi": 88.0
     },
     "3": {
-     "races": 37,
+     "races": 38,
      "hits": 8,
-     "hitRate": 21.6,
-     "roi": 110.8
+     "hitRate": 21.1,
+     "roi": 106.4
     },
     "4": {
-     "races": 39,
+     "races": 40,
      "hits": 6,
-     "hitRate": 15.4,
-     "roi": 59.3
+     "hitRate": 15.0,
+     "roi": 56.7
     },
     "5": {
-     "races": 34,
-     "hits": 6,
-     "hitRate": 17.6,
-     "roi": 41.3
+     "races": 35,
+     "hits": 7,
+     "hitRate": 20.0,
+     "roi": 49.2
     },
     "6": {
-     "races": 35,
-     "hits": 4,
-     "hitRate": 11.4,
-     "roi": 24.2
+     "races": 36,
+     "hits": 5,
+     "hitRate": 13.9,
+     "roi": 49.6
     },
     "7": {
-     "races": 35,
+     "races": 36,
      "hits": 9,
-     "hitRate": 25.7,
-     "roi": 70.6
+     "hitRate": 25.0,
+     "roi": 69.0
     },
     "8": {
      "races": 32,
@@ -1578,22 +1578,22 @@
      "roi": 20.3
     },
     "9": {
-     "races": 31,
+     "races": 32,
      "hits": 5,
-     "hitRate": 16.1,
-     "roi": 51.5
+     "hitRate": 15.6,
+     "roi": 50.7
     },
     "10": {
-     "races": 36,
-     "hits": 9,
-     "hitRate": 25.0,
-     "roi": 115.5
+     "races": 37,
+     "hits": 10,
+     "hitRate": 27.0,
+     "roi": 134.1
     },
     "11": {
-     "races": 37,
+     "races": 38,
      "hits": 9,
-     "hitRate": 24.3,
-     "roi": 112.9
+     "hitRate": 23.7,
+     "roi": 111.1
     },
     "12": {
      "races": 35,
@@ -1684,10 +1684,10 @@
    }
   },
   "22": {
-   "races": 571,
-   "hits": 104,
-   "hitRate": 18.2,
-   "roi": 88.4,
+   "races": 582,
+   "hits": 105,
+   "hitRate": 18.0,
+   "roi": 87.0,
    "byRace": {
     "1": {
      "races": 40,
@@ -1696,70 +1696,70 @@
      "roi": 53.1
     },
     "2": {
-     "races": 50,
+     "races": 51,
      "hits": 14,
-     "hitRate": 28.0,
-     "roi": 153.1
+     "hitRate": 27.5,
+     "roi": 150.5
     },
     "3": {
-     "races": 50,
+     "races": 51,
      "hits": 13,
-     "hitRate": 26.0,
-     "roi": 86.4
+     "hitRate": 25.5,
+     "roi": 85.3
     },
     "4": {
-     "races": 50,
+     "races": 51,
      "hits": 7,
-     "hitRate": 14.0,
-     "roi": 62.2
+     "hitRate": 13.7,
+     "roi": 60.9
     },
     "5": {
-     "races": 50,
-     "hits": 12,
-     "hitRate": 24.0,
-     "roi": 139.7
+     "races": 51,
+     "hits": 13,
+     "hitRate": 25.5,
+     "roi": 139.0
     },
     "6": {
-     "races": 49,
+     "races": 50,
      "hits": 9,
-     "hitRate": 18.4,
-     "roi": 66.0
+     "hitRate": 18.0,
+     "roi": 64.9
     },
     "7": {
-     "races": 46,
-     "hits": 9,
-     "hitRate": 19.6,
-     "roi": 72.8
-    },
-    "8": {
-     "races": 46,
-     "hits": 6,
-     "hitRate": 13.0,
-     "roi": 40.7
-    },
-    "9": {
-     "races": 49,
-     "hits": 5,
-     "hitRate": 10.2,
-     "roi": 44.2
-    },
-    "10": {
-     "races": 47,
-     "hits": 8,
-     "hitRate": 17.0,
-     "roi": 87.9
-    },
-    "11": {
      "races": 47,
      "hits": 9,
      "hitRate": 19.1,
-     "roi": 127.7
+     "roi": 72.2
+    },
+    "8": {
+     "races": 47,
+     "hits": 6,
+     "hitRate": 12.8,
+     "roi": 39.3
+    },
+    "9": {
+     "races": 50,
+     "hits": 5,
+     "hitRate": 10.0,
+     "roi": 43.2
+    },
+    "10": {
+     "races": 48,
+     "hits": 8,
+     "hitRate": 16.7,
+     "roi": 85.8
+    },
+    "11": {
+     "races": 48,
+     "hits": 9,
+     "hitRate": 18.8,
+     "roi": 125.2
     },
     "12": {
-     "races": 47,
+     "races": 48,
      "hits": 8,
-     "hitRate": 17.0,
-     "roi": 76.3
+     "hitRate": 16.7,
+     "roi": 74.8
     }
    }
   },
@@ -1844,82 +1844,82 @@
    }
   },
   "24": {
-   "races": 557,
-   "hits": 80,
-   "hitRate": 14.4,
-   "roi": 70.1,
+   "races": 569,
+   "hits": 84,
+   "hitRate": 14.8,
+   "roi": 71.3,
    "byRace": {
     "1": {
-     "races": 51,
-     "hits": 8,
-     "hitRate": 15.7,
-     "roi": 96.2
+     "races": 52,
+     "hits": 9,
+     "hitRate": 17.3,
+     "roi": 97.3
     },
     "2": {
-     "races": 50,
-     "hits": 9,
-     "hitRate": 18.0,
-     "roi": 63.6
+     "races": 51,
+     "hits": 10,
+     "hitRate": 19.6,
+     "roi": 72.9
     },
     "3": {
-     "races": 51,
-     "hits": 8,
-     "hitRate": 15.7,
-     "roi": 75.1
+     "races": 52,
+     "hits": 9,
+     "hitRate": 17.3,
+     "roi": 78.2
     },
     "4": {
-     "races": 48,
+     "races": 49,
      "hits": 8,
-     "hitRate": 16.7,
-     "roi": 108.2
+     "hitRate": 16.3,
+     "roi": 103.6
     },
     "5": {
-     "races": 46,
+     "races": 47,
      "hits": 2,
      "hitRate": 4.3,
      "roi": 5.8
     },
     "6": {
-     "races": 50,
-     "hits": 5,
-     "hitRate": 10.0,
-     "roi": 24.0
+     "races": 51,
+     "hits": 6,
+     "hitRate": 11.8,
+     "roi": 33.6
     },
     "7": {
-     "races": 45,
+     "races": 46,
      "hits": 10,
-     "hitRate": 22.2,
-     "roi": 83.4
+     "hitRate": 21.7,
+     "roi": 82.4
     },
     "8": {
-     "races": 48,
+     "races": 49,
      "hits": 9,
-     "hitRate": 18.8,
-     "roi": 112.3
+     "hitRate": 18.4,
+     "roi": 107.2
     },
     "9": {
-     "races": 43,
+     "races": 44,
      "hits": 4,
-     "hitRate": 9.3,
-     "roi": 36.5
+     "hitRate": 9.1,
+     "roi": 35.3
     },
     "10": {
-     "races": 41,
+     "races": 42,
      "hits": 7,
-     "hitRate": 17.1,
-     "roi": 103.9
+     "hitRate": 16.7,
+     "roi": 101.4
     },
     "11": {
-     "races": 39,
+     "races": 40,
      "hits": 6,
-     "hitRate": 15.4,
-     "roi": 83.1
+     "hitRate": 15.0,
+     "roi": 81.9
     },
     "12": {
-     "races": 45,
+     "races": 46,
      "hits": 4,
-     "hitRate": 8.9,
-     "roi": 50.4
+     "hitRate": 8.7,
+     "roi": 48.6
     }
    }
   }
