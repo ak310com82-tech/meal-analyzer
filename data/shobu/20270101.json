@@ -1,0 +1,78 @@
+{
+ "date": "2027-01-01",
+ "start": 1900,
+ "bets": [
+  {
+   "venue": 10,
+   "venueName": "三国",
+   "race": 1,
+   "deadline": "2027-01-01T08:50:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-3-4"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命89%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  },
+  {
+   "venue": 17,
+   "venueName": "宮島",
+   "race": 1,
+   "deadline": "2027-01-01T10:11:00+09:00",
+   "picks": [
+    "1-3-2",
+    "1-2-3"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命89%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  },
+  {
+   "venue": 17,
+   "venueName": "宮島",
+   "race": 6,
+   "deadline": "2027-01-01T12:37:00+09:00",
+   "picks": [
+    "1-2-4",
+    "1-4-2"
+   ],
+   "points": 2,
+   "unit": 0,
+   "stake": 0,
+   "mode": "通常",
+   "status": "planned",
+   "payout": null,
+   "balanceAfter": null,
+   "reason": "朝の見立て：本命90%、頭堅い級。本日の3レースに入れた。金額は締切前に、目標までの不足分から逆算して決める。"
+  }
+ ],
+ "finalBalance": null,
+ "pl": null,
+ "comment": "本日は買うつもりのレースがなく、勝負なし。",
+ "notes": [],
+ "updated": "2027-01-01T07:56:08+09:00",
+ "season": {
+  "no": 2,
+  "startDate": "2026-12-28",
+  "target": 150000,
+  "deadlineDays": 30,
+  "endDate": "2027-01-26",
+  "daysLeft": 26,
+  "openingBalance": 1900,
+  "balance": 1900,
+  "settledBalance": 1900,
+  "remaining": 148100,
+  "closed": null
+ }
+}
