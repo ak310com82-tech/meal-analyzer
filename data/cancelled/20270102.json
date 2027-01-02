@@ -24,6 +24,30 @@
   {
    "stad": 8,
    "race": 6
+  },
+  {
+   "stad": 8,
+   "race": 7
+  },
+  {
+   "stad": 8,
+   "race": 8
+  },
+  {
+   "stad": 9,
+   "race": 4
+  },
+  {
+   "stad": 9,
+   "race": 5
+  },
+  {
+   "stad": 9,
+   "race": 6
+  },
+  {
+   "stad": 9,
+   "race": 7
   }
  ]
 }
